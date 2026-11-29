@@ -24,3 +24,8 @@ RewriteRule ^installnow/thank-you$ install-thank-you.php [L]
 <Files "campaign-common.php">
 Require all denied
 </Files>
+
+# Internal email helpers are not public endpoints.
+<FilesMatch "^(email-notifications|retry-inquiry-emails|jrn-mailer-.*)\.php$">
+Require all denied
+</FilesMatch>

@@ -5,3 +5,7 @@
 config.local.php
 *.log
 *.zip
+
+# SMTP credentials and private inquiry records must never be committed.
+mail-config.php
+.jrn-solar-private/

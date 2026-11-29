@@ -27,6 +27,13 @@ catch (Throwable $e) {
     error_log('JRN campaign: '.($e->getMessage()==='RATE_LIMIT'?'rate limited':'storage unavailable'));
     fail_form($e->getMessage()==='RATE_LIMIT'?'You’ve sent several inquiries recently. Please wait 15 minutes before trying again.':'We couldn’t save your inquiry just now. Please try again, or contact JRN at 0966 805 3179.');
 }
+// The inquiry is already saved. Notification failures must never reject it.
+try {
+    require_once __DIR__.'/email-notifications.php';
+    jrn_deliver_notification($reference);
+} catch (Throwable $notificationError) {
+    error_log('JRN inquiry saved; notification unavailable: '.$reference);
+}
 $_SESSION['last_submission']=$submission;
 $_SESSION['receipt']=['reference'=>$reference,'created_at'=>time()];
 $_SESSION['lead_event_pending']=true;
