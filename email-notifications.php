@@ -7,7 +7,7 @@ function jrn_mail_config(): ?array {
     if (!is_file($path)) { return null; }
     $config=require $path;
     if (!is_array($config) || empty($config['password']) || $config['password']==='REPLACE_WITH_MAILBOX_PASSWORD') { return null; }
-    return ['username'=>'ralph@jrnsolar.com','recipient'=>'ralph@jrnsolar.com','password'=>(string)$config['password']];
+    return ['username'=>'ralp@jrnsolar.com','recipient'=>'ralp@jrnsolar.com','password'=>(string)$config['password']];
 }
 function jrn_notification_dir(): string {
     $dir=private_dir().'/email-notifications';
