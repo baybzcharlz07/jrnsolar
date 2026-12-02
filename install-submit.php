@@ -5,7 +5,7 @@ if ((int)($_SERVER['CONTENT_LENGTH'] ?? 0) > 12000) { http_response_code(413); e
 function val(string $k): string { return isset($_POST[$k]) && is_string($_POST[$k]) ? trim($_POST[$k]) : ''; }
 function fail_form(string $message): void {
     $_SESSION['form_error']=$message; $_SESSION['form_old']=[];
-    foreach (['name','phone','city','bill','property','system'] as $key) { $_SESSION['form_old'][$key]=substr(val($key),0,160); }
+    foreach (['name','phone','city','bill','property','system','installation_timeline','payment_plan','financing_type','bank_status','bank_name'] as $key) { $_SESSION['form_old'][$key]=substr(val($key),0,160); }
     go('/installnow#solar-quote');
 }
 if (empty($_SESSION['csrf']) || !hash_equals($_SESSION['csrf'],val('csrf'))) { fail_form('Your form session expired. Please check your details and submit again.'); }
@@ -20,8 +20,11 @@ if (strlen($city)<2 || strlen($city)>120 || preg_match('/[\x00-\x1F]/',$city)) {
 if (!in_array($bill,['Below ₱3,000','₱3,000–₱5,000','₱5,001–₱10,000','₱10,001–₱20,000','Above ₱20,000'],true)) { fail_form('Please select your monthly electricity bill range.'); }
 if (!in_array($property,['','Home','Business','Other'],true) || !in_array($system,['','6 kW','8 kW','12 kW','Larger system'],true)) { fail_form('Please check your property and system selections.'); }
 if (val('consent') !== 'yes') { fail_form('Please agree that JRN may contact you about this inquiry.'); }
+require_once __DIR__.'/lead-qualification.php';
+try { $qualification=jrn_qualification($_POST); } catch (InvalidArgumentException $error) { fail_form($error->getMessage()); }
 $reference='JRN-'.strtoupper(bin2hex(random_bytes(6)));
 $lead=['reference'=>$reference,'submission_id'=>$submission,'created_at'=>gmdate('c'),'source'=>'installnow','name'=>$name,'phone'=>$phone,'city'=>$city,'bill'=>$bill,'property'=>$property,'system'=>$system,'consent'=>true,'consent_version'=>'2026-11-19','campaign'=>$_SESSION['campaign_tags'] ?? []];
+$lead=array_merge($lead,$qualification);
 try { $reference=store_lead($lead); }
 catch (Throwable $e) {
     error_log('JRN campaign: '.($e->getMessage()==='RATE_LIMIT'?'rate limited':'storage unavailable'));

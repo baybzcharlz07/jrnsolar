@@ -26,6 +26,6 @@ Require all denied
 </Files>
 
 # Internal email helpers are not public endpoints.
-<FilesMatch "^(email-notifications|retry-inquiry-emails|jrn-mailer-.*)\.php$">
+<FilesMatch "^(email-notifications|retry-inquiry-emails|lead-qualification|jrn-mailer-.*)\.php$">
 Require all denied
 </FilesMatch>

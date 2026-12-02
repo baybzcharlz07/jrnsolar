@@ -45,6 +45,7 @@ function jrn_send_lead_mail(array $lead,array $config): void {
     $mail->Subject='New solar inquiry | '.$reference;
     $mail->MessageID='<'.strtolower($reference).'.inquiry@jrnsolar.com>';
     $rows=['Reference'=>$reference,'Received (Philippine time)'=>(new DateTimeImmutable((string)$lead['created_at']))->setTimezone(new DateTimeZone('Asia/Manila'))->format('d M Y, g:i A'),'Name'=>$lead['name'],'Phone'=>$lead['phone'],'Location'=>$lead['city'],'Monthly bill'=>$lead['bill'],'Property type'=>$lead['property'] ?: 'Not specified','System interest'=>$lead['system'] ?: 'Not sure yet'];
+    foreach (['installation_timeline'=>'Installation timeline','payment_plan'=>'Payment plan','financing_type'=>'Financing preference','bank_status'=>'Bank already in mind','bank_name'=>'Preferred bank'] as $key=>$label) { if (!empty($lead[$key])) { $rows[$label]=$lead[$key]; } }
     $html='';$plain="New JRN Solar inquiry\n\n";
     foreach ($rows as $label=>$value) { $html.='<tr><th align="left" style="padding:10px;border-bottom:1px solid #dce4eb">'.esc($label).'</th><td style="padding:10px;border-bottom:1px solid #dce4eb">'.esc($value).'</td></tr>'; $plain.=$label.': '.$value."\n"; }
     $phone=(string)$lead['phone'];$dial=preg_replace('/[^0-9+]/','',$phone);

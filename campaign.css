@@ -17,3 +17,5 @@
 
 /* Keep slider focus clear of labels and align result amounts. */
 .bill-card input[type=range]{border:0;border-radius:0;box-shadow:none;background:transparent;outline:none;margin-bottom:10px}.bill-card input[type=range]:focus{outline:none;border:0;box-shadow:none}.bill-card input[type=range]:focus-visible{outline:2px solid var(--navy);outline-offset:2px}.bill-results>div{display:flex;flex-direction:column;min-width:0}.bill-results strong{margin-top:auto;padding-top:8px;font-variant-numeric:tabular-nums;white-space:nowrap}.bill-results span{margin-bottom:0}
+
+.finance-details[hidden],.bank-details[hidden],.bank-name-field[hidden]{display:none}.finance-details,.bank-details{display:grid;gap:16px}.finance-details{padding:16px;background:#f1f5f8;border-radius:8px;border-left:3px solid var(--gold)}.qualification-note{font-size:12px!important;line-height:1.6;color:var(--muted);margin:17px 0}.form-progress span{width:33.333%}.form-step[data-step="3"] .consent{margin-top:16px}
