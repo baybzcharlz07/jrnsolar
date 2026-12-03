@@ -38,7 +38,7 @@ try {
     error_log('JRN inquiry saved; notification unavailable: '.$reference);
 }
 $_SESSION['last_submission']=$submission;
-$_SESSION['receipt']=['reference'=>$reference,'created_at'=>time()];
+$_SESSION['receipt']=['reference'=>$reference,'created_at'=>time(),'form'=>val('qualification_version')==='1'?'installnow':'packages'];
 $_SESSION['lead_event_pending']=true;
 unset($_SESSION['form_old'],$_SESSION['form_error']);
 go('/installnow/thank-you');
