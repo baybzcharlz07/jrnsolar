@@ -16,6 +16,12 @@ RewriteRule ^pricing$ pricing.php [L]
 RewriteRule ^(services|about|quote|pricing)/$ /$1 [R=301,L]
 RewriteRule ^(services|about|quote|pricing)$ $1.html [L]
 
+# News index and individual articles.
+RewriteRule ^news/$ /news [R=301,L]
+RewriteRule ^news/([a-z0-9-]+)/$ /news/$1 [R=301,L]
+RewriteRule ^news/([a-z0-9-]+)$ news.php?article=$1 [L,QSA]
+RewriteRule ^news$ news.php [L]
+
 # Dedicated solar service pages.
 RewriteRule ^services/(home|business|custom)/$ /services/$1 [R=301,L]
 RewriteRule ^services/(home|business|custom)$ solar-services.php?service=$1 [L,QSA]
