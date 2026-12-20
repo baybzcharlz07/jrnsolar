@@ -16,6 +16,10 @@ RewriteRule ^pricing$ pricing.php [L]
 RewriteRule ^(services|about|quote|pricing)/$ /$1 [R=301,L]
 RewriteRule ^(services|about|quote|pricing)$ $1.html [L]
 
+# Dedicated solar service pages.
+RewriteRule ^services/(home|business|custom)/$ /services/$1 [R=301,L]
+RewriteRule ^services/(home|business|custom)$ solar-services.php?service=$1 [L,QSA]
+
 # Local service-area pages.
 RewriteRule ^locations/(bacolod|talisay|silay|bago)/$ /locations/$1 [R=301,L]
 RewriteRule ^locations/$ /locations [R=301,L]

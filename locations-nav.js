@@ -1,9 +1,9 @@
 (()=>{
- const menu=document.querySelector('.locations-menu');
- document.addEventListener('click',event=>{if(menu&&!menu.contains(event.target))menu.open=false;});
- menu?.addEventListener('keydown',event=>{if(event.key==='Escape'){menu.open=false;menu.querySelector('summary').focus();}});
- // Existing pages own their main menu. Location pages use this shared handler.
- if(!location.pathname.startsWith('/locations'))return;
+ const menus=Array.from(document.querySelectorAll('.locations-menu,.services-menu'));
+ document.addEventListener('click',event=>{menus.forEach(menu=>{if(!menu.contains(event.target))menu.open=false;});});
+ menus.forEach(menu=>menu.addEventListener('keydown',event=>{if(event.key==='Escape'){menu.open=false;menu.querySelector('summary').focus();event.stopPropagation();}}));
+ // Existing pages own their main menu. New service and location pages use this handler.
+ if(!location.pathname.startsWith('/locations')&&!location.pathname.startsWith('/services/'))return;
  const toggle=document.querySelector('.menutoggle'),nav=document.getElementById('mainmenu');
  toggle?.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Close navigation menu':'Open navigation menu');nav.classList.toggle('open',open);});
  document.addEventListener('keydown',event=>{if(event.key==='Escape'&&nav.classList.contains('open')){nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.focus();}});

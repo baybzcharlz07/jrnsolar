@@ -1,0 +1,191 @@
+{
+  "home": {
+    "label": "Home",
+    "title": "Home Solar Installation in Negros Occidental | JRN Solar",
+    "description": "Explore residential solar panels, hybrid systems and battery backup for your home in Bacolod, Talisay, Silay or Bago. Request a JRN solar quote.",
+    "eyebrow": "Residential solar · Negros Occidental",
+    "h1": "Solar for your home.",
+    "intro": "Put daytime sunshine to work for the appliances you use every day. JRN Solar helps homeowners in Bacolod, Talisay, Silay and Bago explore a residential solar installation around their electricity bill, roof and household routine.",
+    "photo": "jrn-rooftop.jpg",
+    "alt": "Solar panels mounted on a green metal roof in a JRN installation photo",
+    "second": "jrn-inverter-battery.jpg",
+    "second_alt": "Solis inverter, electrical protection equipment and Pylontech battery installed by JRN",
+    "heading": "A home solar system built around your day.",
+    "body": "The right starting point is how your home uses electricity. Air-conditioning, refrigerators, home office equipment and laundry can create useful daytime loads. If most of your electricity use is after sunset, your system design and battery discussion will be different. A monthly bill helps begin the assessment, while appliance schedules give a clearer picture.",
+    "cards": [
+      [
+        "Use solar during the day",
+        "Rooftop solar panels generate electricity when sunlight is available. Using suitable appliances during these hours can help reduce the energy you buy from the grid. Output and bill reduction depend on the equipment, sunlight and your consumption."
+      ],
+      [
+        "Consider battery storage",
+        "A compatible hybrid solar system can store energy for later use. Discuss which appliances you want to support, their power demand and your desired backup hours before choosing battery capacity."
+      ],
+      [
+        "Check your roof first",
+        "Roof condition, available space, shade, mounting arrangements and electrical equipment all affect the installation plan. Tell JRN about roof repairs or renovations before the panel layout is agreed."
+      ]
+    ],
+    "plan_title": "Grid-tied or hybrid solar for your home?",
+    "plan_body": "A grid-tied setup uses solar alongside utility power and may suit a household focused on daytime electricity use. A hybrid setup adds compatible battery capability when storage or essential-load backup is part of the plan. The inverter, battery and installation arrangements must work together.",
+    "plan_note": "A standard grid-tied system shuts down during a grid outage. Backup power requires a compatible system, available battery charge and the correct isolation and backup equipment.",
+    "check_title": "Tell us what your household needs.",
+    "check": [
+      "Your usual monthly bill and recent kWh consumption",
+      "Your location and clear photos of the roof",
+      "Daytime and evening appliance schedules",
+      "Essential appliances you want to back up",
+      "Your preferred installation timing and budget"
+    ],
+    "package_title": "Compare home solar packages.",
+    "package_body": "Explore published system sizes and battery options before requesting a quotation. Panel capacity, inverter rating and battery storage describe different parts of a system; they should be considered together. JRN will confirm the proposed equipment, accessories, installation scope, tax treatment and final price for your property.",
+    "faqs": [
+      [
+        "How much does home solar installation cost?",
+        "The price depends on panel capacity, inverter choice, battery storage, roof conditions and installation requirements. Review the published JRN packages for starting prices, then request a property-specific quotation with confirmed inclusions."
+      ],
+      [
+        "What size solar system do I need for my house?",
+        "Your bill is a starting point, but daytime consumption, roof space, shading and backup needs also matter. Share appliance schedules with JRN so system sizing reflects the way your home uses electricity."
+      ],
+      [
+        "Can solar run my air conditioner?",
+        "Suitability depends on the air conditioner’s demand, when it runs and the system design. A battery also needs enough capacity and power capability if you want to use the appliance during an outage or after sunset."
+      ],
+      [
+        "Do I need a battery for residential solar?",
+        "Battery storage is a design choice based on your needs. A household focused on daytime use can discuss battery-free options, while storage and outage backup require compatible equipment."
+      ],
+      [
+        "Can I apply for net metering?",
+        "Ask about your utility’s current requirements and whether the proposed system is suitable. Approval and export arrangements are subject to the relevant utility process; they are not automatic with a solar installation."
+      ]
+    ]
+  },
+  "business": {
+    "label": "Business",
+    "title": "Commercial Solar Installation in Negros Occidental | JRN",
+    "description": "Plan commercial rooftop solar for your shop, office or business in Bacolod and nearby Negros Occidental cities. Discuss loads, batteries and a JRN quote.",
+    "eyebrow": "Commercial solar · Negros Occidental",
+    "h1": "Solar for your business.",
+    "intro": "Make solar part of your working day. JRN Solar helps businesses in Bacolod, Talisay, Silay and Bago explore a commercial solar installation around operating hours, electricity consumption and the equipment their work depends on.",
+    "photo": "jrn-install-team.jpg",
+    "alt": "JRN installation team working beside rooftop solar panels on a green metal roof",
+    "second": "jrn-rooftop.jpg",
+    "second_alt": "Roof-mounted solar panel array photographed during a JRN installation",
+    "heading": "Start with the way your business uses power.",
+    "body": "A shop open during daylight, an office with air-conditioning and a business with refrigeration have different load patterns. Commercial rooftop solar planning starts with recent bills, opening hours and a list of major equipment. This helps connect the panel layout and inverter capacity to actual daytime demand instead of choosing a package by floor area alone.",
+    "cards": [
+      [
+        "Match operating hours",
+        "Identify equipment that runs while solar production is available. Lighting, air-conditioning, computers and refrigeration can all contribute to the daytime load, depending on how your business operates."
+      ],
+      [
+        "Prioritise essential equipment",
+        "Separate routine bill reduction from your backup requirements. Tell JRN which equipment must stay available during an outage, its power rating and how many hours of support you need."
+      ],
+      [
+        "Review the installation site",
+        "Roof access, condition, shade, cable routes and the location of electrical equipment need review. If you lease the premises, confirm permission for roof and electrical alterations before proceeding."
+      ]
+    ],
+    "plan_title": "Plan daytime savings and continuity together.",
+    "plan_body": "A commercial grid-tied system can offset part of the electricity used during sunlight hours. If outage support matters, discuss a compatible hybrid inverter, battery storage and a dedicated essential-load arrangement. Motors, pumps and other equipment with starting surges need a specific assessment.",
+    "plan_note": "Solar capacity alone does not guarantee that every appliance can operate in a brownout. Backup capability depends on the inverter, battery, equipment demand, stored energy and installation design.",
+    "check_title": "Prepare a useful business brief.",
+    "check": [
+      "Recent electricity bills and monthly kWh use",
+      "Opening hours and daytime equipment schedules",
+      "Major equipment ratings and any motor starting loads",
+      "Roof ownership or the property owner’s permission",
+      "Essential-load priorities and planned business expansion"
+    ],
+    "package_title": "Commercial solar needs an individual scope.",
+    "package_body": "Published packages help you compare equipment and battery options. For higher demand, JRN also offers discussions for 20 kW setups and above. The final proposal should state the panel and inverter capacities, storage option, installation requirements and price. Any projected savings should use your consumption pattern and clearly stated assumptions.",
+    "faqs": [
+      [
+        "Is commercial solar suitable for a small business?",
+        "It can be worth assessing when the premises have usable roof space and electricity demand during sunlight hours. JRN will discuss your bills, operating schedule and site before recommending equipment."
+      ],
+      [
+        "How much can my business save with solar?",
+        "Savings vary with system output, daytime consumption, tariffs, utility charges and any export arrangement. The website calculator is an illustrative scenario; a business proposal needs assumptions based on your actual loads."
+      ],
+      [
+        "Can solar keep my business running during brownouts?",
+        "Only a properly designed backup-capable system can support selected loads during an outage. A standard grid-tied system shuts down with the grid. Identify essential equipment so JRN can discuss appropriate hybrid and battery options."
+      ],
+      [
+        "Do you offer solar systems larger than 16 kW?",
+        "JRN can discuss 20 kW setups and higher. Share your demand, roof information and equipment list so the required capacity and project scope can be assessed."
+      ],
+      [
+        "Can solar be installed on leased commercial premises?",
+        "The roof, electrical installation and access arrangements need review, and the owner’s permission may be required. Confirm lease conditions and alteration approvals before agreeing to installation work."
+      ]
+    ]
+  },
+  "custom": {
+    "label": "Custom",
+    "title": "Custom Solar System Design & Setup | JRN Solar Negros",
+    "description": "Need a tailored solar setup? Discuss load assessment, panel sizing, hybrid inverters and battery storage with JRN Solar in Negros Occidental.",
+    "eyebrow": "Custom solar setup · Negros Occidental",
+    "h1": "Your needs. Your solar setup.",
+    "intro": "When your property needs more than a standard package, start with a custom solar setup. JRN Solar can discuss system sizing, inverter options and battery storage for homes, businesses and properties with specific power requirements in Negros Occidental.",
+    "photo": "jrn-system-install.jpg",
+    "alt": "JRN solar installation with a Solis inverter, protection equipment and floor-standing Pylontech battery",
+    "second": "jrn-install-team.jpg",
+    "second_alt": "JRN crew working on solar panel installation and cabling on a metal roof",
+    "heading": "A tailored solar plan starts with your loads.",
+    "body": "Different operating hours, unusual roof layouts, a larger property or specific backup needs can change the right design. A custom solar system assessment brings those requirements together before equipment is selected. Tell JRN what you want solar to do and what you expect to add later, so the scope reflects both your current needs and any practical expansion options.",
+    "cards": [
+      [
+        "Choose the right capacities",
+        "Panel output, inverter power and battery energy capacity serve different purposes. The proposed combination should account for available sunlight, demand, equipment compatibility and installation conditions."
+      ],
+      [
+        "Size backup around priorities",
+        "List the appliances you want to support and the hours you need them. Battery planning must consider both stored energy and the power required by appliances, including equipment with a starting surge."
+      ],
+      [
+        "Plan expansion carefully",
+        "Adding panels or batteries later depends on the inverter limits, voltage and current requirements, battery compatibility and roof space. Explain future plans before the initial equipment is chosen."
+      ]
+    ],
+    "plan_title": "Compare grid-tied, hybrid and standalone needs.",
+    "plan_body": "Begin with the goal: offset daytime utility use, store energy for later or assess power requirements at a site with limited grid access. JRN will discuss which system approach is suitable and what needs further assessment. Standalone operation requires careful consideration of daily demand, available solar energy and backup arrangements.",
+    "plan_note": "If you already have solar equipment, share model numbers and existing system details. Expansion or battery additions need a compatibility assessment before JRN confirms what can be included.",
+    "check_title": "Bring the details that shape the design.",
+    "check": [
+      "Your recent electricity bills or an appliance load list",
+      "Equipment ratings, running hours and starting loads",
+      "Roof photos, available space and property location",
+      "Existing inverter and battery model numbers, if applicable",
+      "Backup hours, future additions and budget priorities"
+    ],
+    "package_title": "From a published package to a tailored proposal.",
+    "package_body": "Use JRN’s packages as a reference for system and battery options, then discuss the changes your property needs. A custom quotation should clearly state the equipment, proposed capacities, installation work, limitations and price. Larger systems, including 20 kW setups and above, require an individual project discussion.",
+    "faqs": [
+      [
+        "What is a custom solar setup?",
+        "It is a solar proposal sized around a property’s actual demand, available space and priorities rather than a fixed equipment list. It can involve different panel capacity, inverter selection, storage or backup arrangements."
+      ],
+      [
+        "Can I expand my existing solar system?",
+        "Possibly, but JRN needs the existing equipment specifications and installation details. Inverter capacity, panel electrical limits, battery compatibility and roof conditions determine what changes are suitable."
+      ],
+      [
+        "How is battery backup capacity chosen?",
+        "Start with an essential-appliance list and the required running time. The assessment must also consider simultaneous demand, starting surges, usable battery capacity and inverter limits."
+      ],
+      [
+        "Can you assess solar for pumps or other equipment?",
+        "Share the equipment nameplate ratings, starting demand and operating schedule. These loads need an individual assessment; a system’s headline kilowatt rating alone does not confirm compatibility."
+      ],
+      [
+        "How do I request a custom solar quote?",
+        "Send your location, bill range and contact details through JRN’s inquiry form, then explain your specific requirements when the team contacts you. Have roof photos and any existing equipment information ready for the discussion."
+      ]
+    ]
+  }
+}
