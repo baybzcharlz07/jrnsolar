@@ -16,6 +16,12 @@ RewriteRule ^pricing$ pricing.php [L]
 RewriteRule ^(services|about|quote|pricing)/$ /$1 [R=301,L]
 RewriteRule ^(services|about|quote|pricing)$ $1.html [L]
 
+# Local service-area pages.
+RewriteRule ^locations/(bacolod|talisay|silay|bago)/$ /locations/$1 [R=301,L]
+RewriteRule ^locations/$ /locations [R=301,L]
+RewriteRule ^locations/(bacolod|talisay|silay|bago)$ locations.php?area=$1 [L,QSA]
+RewriteRule ^locations$ locations.php [L]
+
 # Campaign funnel: no links to the main website.
 RewriteRule ^installnow/$ /installnow [R=301,L]
 RewriteRule ^installnow$ installnow.php [L]

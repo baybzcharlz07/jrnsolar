@@ -1,0 +1,54 @@
+{
+  "bacolod": {
+    "name": "Bacolod",
+    "tag": "Solar for your everyday power needs",
+    "intro": "From a family home to a shop or office, solar in Bacolod starts with the electricity you use during the day. JRN helps you explore rooftop panels, hybrid inverter options and battery storage around your property and budget.",
+    "heading": "Make your daytime electricity work harder.",
+    "body": "Air-conditioning, refrigeration, computers and other daytime loads can shape the solar system you need. Share a recent bill and your operating hours so the discussion starts with your actual usage rather than a system size alone.",
+    "focus": "Homes, shops and offices",
+    "detail": "For a household, we look at when appliances run. For a business, opening hours and essential equipment matter. If most of your electricity use is after sunset, discuss how storage and daytime usage changes could fit your plans.",
+    "roof": "Nearby buildings, roof extensions and trees can shade an urban roof. Send clear roof photos and explain any planned renovation. Roof space, condition, access and electrical equipment all need review before the installation scope is confirmed.",
+    "faq": "Can solar help a Bacolod shop with daytime loads?",
+    "answer": "It can be worth assessing when equipment runs during sunlight hours. JRN will review your bill, operating schedule and available roof area before recommending a setup. Savings vary with the final design and how you use power.",
+    "photo": "jrn-rooftop.jpg"
+  },
+  "talisay": {
+    "name": "Talisay",
+    "tag": "A solar plan for the way your household runs",
+    "intro": "Planning solar for a property in Talisay, Negros Occidental? JRN can discuss a rooftop setup around your bill, roof space and the appliances you want to power. Start with your daily routine and whether backup power is part of your plan.",
+    "heading": "Plan for today’s appliances and tomorrow’s needs.",
+    "body": "A household with daytime air-conditioning has different needs from one that uses most of its electricity in the evening. Tell us what runs while the sun is out, what runs at night and whether you expect to add appliances later.",
+    "focus": "Home energy and future additions",
+    "detail": "If you are renovating or planning a roof extension, bring that into the solar discussion early. Inverter capacity, panel layout and any future battery additions need to be considered together; expansion depends on the equipment and design.",
+    "roof": "Check where trees or neighbouring roofs cast shade and whether your roof is ready for the equipment. For an existing home, clear photos of the roof and electrical panel help JRN prepare the first conversation. A final scope still requires a property assessment.",
+    "faq": "Can I add a battery later to a Talisay solar setup?",
+    "answer": "That depends on the inverter, battery compatibility and installation design. Tell JRN at the quotation stage if storage may be added later, so the equipment options can be discussed before you decide.",
+    "photo": "jrn-install-team.jpg"
+  },
+  "silay": {
+    "name": "Silay",
+    "tag": "Thoughtful solar planning for your property",
+    "intro": "Explore solar installation for your home or business in Silay with JRN. We start with your electricity use and property requirements, then discuss panels, inverter options and storage before preparing a quotation.",
+    "heading": "Start with your building, then choose your system.",
+    "body": "Solar planning should account for the roof you have, the equipment it can support and how the building is used. If there are restrictions on changes to the property, let JRN know before equipment or mounting arrangements are selected.",
+    "focus": "Existing homes and working properties",
+    "detail": "For an older roof, discuss its condition and any repair plans before adding solar. For a business, list daytime equipment and essential loads. These details help separate everyday bill reduction from your requirements for backup power.",
+    "roof": "Roof age, access, shade and the location of electrical equipment all affect installation planning. If the building has heritage, lease or other alteration restrictions, confirm the necessary permissions with the relevant owner or authority.",
+    "faq": "What should I prepare for a solar quote in Silay?",
+    "answer": "Prepare a recent electricity bill, your barangay or property location, roof photos and a list of essential appliances. Mention any roof repairs, permission requirements or limits on building alterations.",
+    "photo": "jrn-inverter-battery.jpg"
+  },
+  "bago": {
+    "name": "Bago",
+    "tag": "Solar that starts with your daily loads",
+    "intro": "For a home, business or rural property in Bago, JRN can help you explore a solar setup around your electricity needs. Share your location, recent bill and the equipment you rely on so we can discuss suitable options.",
+    "heading": "Match solar to the equipment you depend on.",
+    "body": "A home, a workshop and a property with pumps can use electricity very differently. Tell JRN which equipment runs, how long it runs and whether it is used during daylight. Larger loads need an individual design discussion.",
+    "focus": "Homes, businesses and rural properties",
+    "detail": "If your property uses a pump, motor or other equipment with a starting surge, provide its rating and operating schedule. Battery sizing also depends on the loads you want to keep running and the hours of backup you need.",
+    "roof": "Available roof space is only one part of the plan. Equipment location, cable routes, shading and access should also be reviewed. Share your exact property location so JRN can confirm assessment and installation arrangements.",
+    "faq": "Can solar power pumps or motors at my Bago property?",
+    "answer": "Suitability depends on the equipment rating, starting demand, running hours and system design. Send the equipment specifications to JRN for assessment; a package size alone does not confirm that it can run a particular motor.",
+    "photo": "jrn-system-install.jpg"
+  }
+}
